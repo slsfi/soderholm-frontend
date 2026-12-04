@@ -8,10 +8,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## Unreleased
 
+
+
+## [4.2.3-production.1] – 2026-12-04
+
 ### Changed
 
-- Update to base version [`4.2.3`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.2.3) from upstream, original repository.
-- Change backend API to `https://soderholm-api.sls.fi/digitaledition`.
+- Update to base version [`4.2.3`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.2.3) from upstream, original repository. ([f4045de](https://github.com/slsfi/soderholm-frontend/commit/f4045dec7bbf1c76b88a7ff7bd7067cd5b38dd74))
+- Change backend API to `https://soderholm-api.sls.fi/digitaledition`. ([04a9a81](https://github.com/slsfi/soderholm-frontend/commit/04a9a811b637183c6759a5979485ca65c4d7a88e))
 
 
 
@@ -2137,6 +2141,7 @@ siteLogoDimensions: {
 [1.0.1]: https://github.com/slsfi/digital-edition-frontend-ng/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/v1.0.0
 
+[4.2.3-production.1]: https://github.com/slsfi/soderholm-frontend/compare/4.2.1-production.1...4.2.3-production.1
 [4.2.1-production.1]: https://github.com/slsfi/soderholm-frontend/compare/4.2.0-production.1...4.2.1-production.1
 [4.2.0-production.1]: https://github.com/slsfi/soderholm-frontend/compare/4.1.1-production.2...4.2.0-production.1
 [4.1.1-production.2]: https://github.com/slsfi/soderholm-frontend/compare/4.1.1-production.1...4.1.1-production.2
