@@ -355,11 +355,7 @@ page-about {
 }
 
 page-article {
-  .article-toc-list {
-    .article-toc-level-2 {
-      font-weight: normal;
-    }
-  }
+  --article-toc-level-2-font-weight: normal;
 }
 
 page-elastic-search {
