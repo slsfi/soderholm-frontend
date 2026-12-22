@@ -8,13 +8,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 
 ## Unreleased
 
+
+
+## [4.3.1-production.1] – 2026-12-22
+
 ### Changed
 
-- Update to base version [`4.3.1`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.1) from upstream, original repository.
-- Nginx: set real IP from trusted upstream proxy.
-- Set article ToC level 2 font weight with CSS variable.
-- Disable static collection menu generation.
-- Lower SSR rate limit limit to 60 requests per minute.
+- Update to base version [`4.3.1`](https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/4.3.1) from upstream, original repository. ([1005f04](https://github.com/slsfi/soderholm-frontend/commit/1005f04b2344fef6631a3f1b438a160b2d71f860))
+- Nginx: set real IP from trusted upstream proxy. ([7cf61b4](https://github.com/slsfi/soderholm-frontend/commit/7cf61b41ea18fb4d62a1a1bfaaf993f280a8d35f))
+- Set article ToC level 2 font weight with CSS variable. ([90d5518](https://github.com/slsfi/soderholm-frontend/commit/90d55183acd71b5468dbd945a8120df0df961450))
+- Disable static collection menu generation. ([a986432](https://github.com/slsfi/soderholm-frontend/commit/a98643281854243c8aa57d798dbf7350c6bc713e))
+- Lower SSR rate limit limit to 60 requests per minute. ([a33b3c2](https://github.com/slsfi/soderholm-frontend/commit/a33b3c2cd6d7bafc1c9bbd31f42e49f1d5b77bff))
 
 
 
@@ -2220,6 +2224,7 @@ siteLogoDimensions: {
 [1.0.1]: https://github.com/slsfi/digital-edition-frontend-ng/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/slsfi/digital-edition-frontend-ng/releases/tag/v1.0.0
 
+[4.3.1-production.1]: https://github.com/slsfi/soderholm-frontend/compare/4.2.3-production.1...4.3.1-production.1
 [4.2.3-production.1]: https://github.com/slsfi/soderholm-frontend/compare/4.2.1-production.1...4.2.3-production.1
 [4.2.1-production.1]: https://github.com/slsfi/soderholm-frontend/compare/4.2.0-production.1...4.2.1-production.1
 [4.2.0-production.1]: https://github.com/slsfi/soderholm-frontend/compare/4.1.1-production.2...4.2.0-production.1
