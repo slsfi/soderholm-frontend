@@ -14,6 +14,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/), and this
 - Nginx: set real IP from trusted upstream proxy.
 - Set article ToC level 2 font weight with CSS variable.
 - Disable static collection menu generation.
+- Lower SSR rate limit limit to 60 requests per minute.
 
 
 
